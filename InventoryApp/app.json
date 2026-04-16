@@ -1,0 +1,10 @@
+{
+  "name": "InventoryApp",
+  "extra": {
+    "API_BASE_URL": "http://localhost:5000/api"
+  },
+  "displayName": "InventoryApp",
+  "android": {
+    "package": "com.anonymous.inventoryapp"
+  }
+}
